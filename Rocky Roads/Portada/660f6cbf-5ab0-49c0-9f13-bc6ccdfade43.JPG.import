@@ -1,0 +1,35 @@
+[remap]
+
+importer="texture"
+type="StreamTexture"
+path="res://.import/660f6cbf-5ab0-49c0-9f13-bc6ccdfade43.JPG-4eac6b42a8ba4d77d07a00fcc25a45ce.stex"
+metadata={
+"vram_texture": false
+}
+
+[deps]
+
+source_file="res://Rocky Roads/Portada/660f6cbf-5ab0-49c0-9f13-bc6ccdfade43.JPG"
+dest_files=[ "res://.import/660f6cbf-5ab0-49c0-9f13-bc6ccdfade43.JPG-4eac6b42a8ba4d77d07a00fcc25a45ce.stex" ]
+
+[params]
+
+compress/mode=0
+compress/lossy_quality=0.7
+compress/hdr_mode=0
+compress/bptc_ldr=0
+compress/normal_map=0
+flags/repeat=0
+flags/filter=true
+flags/mipmaps=false
+flags/anisotropic=false
+flags/srgb=2
+process/fix_alpha_border=true
+process/premult_alpha=false
+process/HDR_as_SRGB=false
+process/invert_color=false
+process/normal_map_invert_y=false
+stream=false
+size_limit=0
+detect_3d=true
+svg/scale=1.0
